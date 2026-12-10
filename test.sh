@@ -1,4 +1,4 @@
 #!/bin/bash
 
-echo "Production Deployment"
+echo "Production Deployment Completed"
 echo "Development Deployment"
