@@ -1,3 +1,2 @@
-#!bin/bash
-
-echo "lab for merging"
+#!/bin/bash
+echo "Development Deployment"
